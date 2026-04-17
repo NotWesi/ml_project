@@ -4,6 +4,9 @@
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/data/processed" />
+      <excludeFolder url="file://$MODULE_DIR$/data/raw/bdd100k/images/100k/test/trainB" />
+      <excludeFolder url="file://$MODULE_DIR$/data/raw/bdd100k/images/100k/train" />
     </content>
     <orderEntry type="jdk" jdkName="Python 3.13 (ml_project)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
