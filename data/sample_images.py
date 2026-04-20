@@ -6,7 +6,7 @@ import shutil
 SOURCE_DIR = "data/raw/bdd100k/images/100k/train"
 TARGET_DIR = "data/raw/sample_images"
 
-NUM_SAMPLES = 50
+NUM_SAMPLES = 200
 
 # Create target folder
 os.makedirs(TARGET_DIR, exist_ok=True)
