@@ -12,7 +12,7 @@ The pipeline combines:
 
 ---
 
-## 🧠 Key Features
+## Key Features
 
 * End-to-end ML pipeline: **data → detection → preprocessing → training → evaluation**
 * Multi-framework integration:
