@@ -4,9 +4,9 @@ import shutil
 
 # directory paths
 SOURCE_DIR = "data/raw/bdd100k/images/100k/train"
-TARGET_DIR = "data/raw/sample_images"
+TARGET_DIR = "../data/data/raw/sample_images"
 
-NUM_SAMPLES = 200
+NUM_SAMPLES = 300
 
 # Create target folder
 os.makedirs(TARGET_DIR, exist_ok=True)

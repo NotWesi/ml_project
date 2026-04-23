@@ -72,6 +72,6 @@ history = model.fit(
 
 # Save model
 os.makedirs("outputs/models", exist_ok=True)
-model.save("outputs/models/tf_vehicle_classifier.h5")
+model.save("outputs/models/tf_vehicle_classifier.keras")
 
 print("Model training complete and saved.")
